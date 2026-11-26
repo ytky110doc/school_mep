@@ -1,0 +1,59 @@
+\documentclass[a4paper]{article}
+
+% basic
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{fontspec}
+
+% ja
+\usepackage{luatexja}
+%\setmainfont{IPAexMincho}
+%\setmainfont{Noto Serif CJK JP}
+%\setmainfont{Shippori Mincho}
+
+% page
+\usepackage{geometry}
+
+% list
+\usepackage{enumitem}
+\usepackage{markdown}
+
+% graphic
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{minted}
+
+% original command yinstertgraphic{name}{width} (set 0.5 for best)
+\newcommand{\yezgraphic}[2]{ 
+  {
+    \centering
+    \includegraphics[width=#2\textwidth]{#1}
+    \par
+  }
+}
+
+% source
+\usepackage{biblatex}
+
+\usepackage[italic]{hepnames}
+
+% hyperlink
+\usepackage{hyperref}
+\hypersetup{
+  unicode=true
+}
+
+% pandoc
+\def\tightlist{}
+
+% subtitles
+\usepackage{titling}
+\newcommand{\subtitle}[1]{%
+  \posttitle{%
+    \par\end{center}
+    \begin{center}\large#1\end{center}
+    \vskip0.5em}%
+}
+
+% first indenting (paragraph indent after \section)
+\usepackage{indentfirst}
