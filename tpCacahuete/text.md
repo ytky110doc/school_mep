@@ -1,10 +1,11 @@
 
 # Introduction
 
-Le but de ce travail pratique est de trouver l'énergie qu'une cacahuète contient.
+Le but de ce travail pratique est de calculer l'énergie qu'une cacahuète contient.
 On chauffe de l'eau en brûlant de la cacahuète,
 calcule l'énergie thermique depuis la variation de la température de l'eau,
 et on peut trouver l'énergie qu'une cacahuète donne.
+Et on compara avec l'énergie marquée sur l'embalage ce qui est $2640 \mathrm{kJ}$.
 
 ## Théories
 
@@ -13,11 +14,28 @@ Voici les deux formules les plus importantes.
 $$
 \begin{align*}
 E_{\text{combustion}} &= m \cdot H \\
-E_{\text{thermique}} &= m \cdot c \cdot \Delta T
+E_{\text{thermique}} &= m \cdot c \cdot \Delta T \\
 \end{align*}
 $$
 
-Comment calculer $H$ de la cacahuète.
+où
+
+$$
+\begin{align*}
+m &= \text{masse du corps} [\mathrm{kg}] \\
+H &= \text{pouvoir énergétique du combustible} [\mathrm{J \cdot kg^{-1}}] \\
+c &= \text{chaleur massique du corps} [\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}] \\
+\Delta T &= \text{variation du température du corps} \\
+\end{align*}
+$$
+
+Le pouvoir éngergitique est l'énergie produit en brûlant $1 [\mathrm{kg}]$ du combustible
+en $[\mathrm{J \cdot kg^{-1}}]$.
+
+La chaleur massique d'une matière est l'énergie nécessaire pour augmenter la température
+d'un kg de cette matière d'un degré en $[\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}]$.
+
+Voici comment calculer $H$ de la cacahuète.
 
 $$
 \begin{align*}
