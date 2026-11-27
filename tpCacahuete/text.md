@@ -1,10 +1,10 @@
 
 # Introduction
 
-Le but de ce travail pratique est de trouver l'énergie qu'un cacahuète contient.
-On chauffe de l'eau en brûlant du cacahuète,
+Le but de ce travail pratique est de trouver l'énergie qu'une cacahuète contient.
+On chauffe de l'eau en brûlant de la cacahuète,
 calcule l'énergie thermique depuis la variation de la température de l'eau,
-et on peut trouver l'énergie qu'un cacahuète donne.
+et on peut trouver l'énergie qu'une cacahuète donne.
 
 ## Théories
 
@@ -17,7 +17,7 @@ E_{\text{thermique}} &= m \cdot c \cdot \Delta T
 \end{align*}
 $$
 
-Comment calculer $H$ du cacahuète.
+Comment calculer $H$ de la cacahuète.
 
 $$
 \begin{align*}
@@ -100,7 +100,7 @@ H &= \frac{(20 \pm5) \cdot10^{-3} \cdot 4180 \cdot (20\pm 1)}{(0.5 \pm 0.05) \cd
 \end{align*}
 $$
 
-Ensuite nous avons changé la masse de cacahuète: nous avons utilisé un demi cacahuète.
+Ensuite nous avons changé la masse de cacahuète: nous avons utilisé une demi-cacahuète.
 
 $$
 \begin{align*}
