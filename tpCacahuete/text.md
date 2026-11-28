@@ -5,11 +5,11 @@ Le but de ce travail pratique est de calculer l'énergie qu'une cacahuète conti
 On chauffe de l'eau en brûlant de la cacahuète,
 calcule l'énergie thermique depuis la variation de la température de l'eau,
 et on peut trouver l'énergie qu'une cacahuète donne.
-Et on compara avec l'énergie marquée sur l'embalage ce qui est $2640 \mathrm{kJ}$.
+Et on compara avec l'énergie marquée sur l'embalage qui est $2640 \ \mathrm{kJ} / 100 \ \mathrm{g}$.
 
 ## Théories
 
-Voici les deux formules les plus importantes.
+Voici les deux formules les plus importantes pour cette recherche.
 
 $$
 \begin{align*}
@@ -22,20 +22,27 @@ où
 
 $$
 \begin{align*}
-m &= \text{masse du corps} [\mathrm{kg}] \\
-H &= \text{pouvoir énergétique du combustible} [\mathrm{J \cdot kg^{-1}}] \\
-c &= \text{chaleur massique du corps} [\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}] \\
-\Delta T &= \text{variation du température du corps} \\
+E &= \text{énergie} \ [\mathrm{J}] \\
+m &= \text{masse du corps} \ [\mathrm{kg}] \\
+H &= \text{pouvoir énergétique du combustible} \ [\mathrm{J \cdot kg^{-1}}] \\
+c &= \text{chaleur massique du corps} \ [\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}] \\
+\Delta T &= \text{variation du température du corps} \ [\mathrm{^\circ C}] \\
 \end{align*}
 $$
 
-Le pouvoir éngergitique est l'énergie produit en brûlant $1 [\mathrm{kg}]$ du combustible
-en $[\mathrm{J \cdot kg^{-1}}]$.
+Le pouvoir éngergétique d'un combustible est l'énergie produit
+en brûlant $1 [\mathrm{kg}]$ de cette matière.
+Unité en $[\mathrm{J \cdot kg^{-1}}]$.
 
 La chaleur massique d'une matière est l'énergie nécessaire pour augmenter la température
-d'un kg de cette matière d'un degré en $[\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}]$.
+d'un kg de cette matière d'un degré.
+Unité en $[\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}]$.
 
-Voici comment calculer $H$ de la cacahuète.
+Voici comment calculer $H$ de la cacahuète. Pour la calculer,
+on suppose que l'énergie thermique de l'eau et
+l'énergie de combustion de la cacahuète est égale.
+Évidemment, il y a des pertes donc ce n'est pas précis.
+On compara avec la valeur donnée que je nomme $H_\text{donnée}$.
 
 $$
 \begin{align*}
@@ -43,7 +50,10 @@ E_{\text{combustion}} &= E_{\text{thermique}} \\
 m_{\text{cacahuète}} \ [\mathrm{kg}] \cdot H_{\text{cacahuète}} \ [\mathrm{J \cdot kg^{-1}}] &=
 m_{\text{eau}} \ [\mathrm{kg}] \cdot c_{\text{eau}} \ [\mathrm{J \cdot kg^{-1} \cdot {}^\circ C^{-1}}]
 \cdot \Delta T_{\text{eau}} \ [\mathrm{{}^\circ C}] \\
-H &= \frac{m_{\text{eau}} \cdot c \cdot \Delta T}{m_{\text{cacahuète}}} \ [\mathrm{J \cdot kg^{-1}}]
+H &= \frac{m_{\text{eau}} \cdot c \cdot \Delta T}{m_{\text{cacahuète}}} \ [\mathrm{J \cdot kg^{-1}}] \\
+\\
+H\text{donnée} &= 2640 \ \mathrm{kJ} / 100 \ \mathrm{g} \\
+&= 26400 \cdot 10^3 \ [\mathrm{J \cdot kg^{-1}}]
 \end{align*}
 $$
 
@@ -67,21 +77,21 @@ m_{\text{quart\ cacahuète}} &= (0.5 \pm 0.05) \cdot 10^{-3} \ [\mathrm{kg}] \\
 \end{align*}
 $$
 
-## e1
+e1:
 
 $$
 \begin{align*}
-T_{\text{init}} \  [\mathrm{{}^\circ C}] &= 22.5 \pm 0.5\\
-T_{\text{final}} \  [\mathrm{{}^\circ C}] &= 46.5 \pm 0.5\\
-\Delta T \  [\mathrm{{}^\circ C}] &= T_{\text{final}} - T_{\text{init}} \\
-&= 24 \pm 1\\
+T_{\text{init}} &= 22.5 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
+T_{\text{final}}&= 46.5 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
+\Delta T&= T_{\text{final}} - T_{\text{init}} \\
+&= 24 \pm 1 \  [\mathrm{{}^\circ C}] \\
 \\
 H &= \frac{(20 \pm5) \cdot10^{-3} \cdot 4180 \cdot (24\pm 1)}{(0.5 \pm 0.05) \cdot 10^{-3}} \\
 &= n \pm i \\
 n &= \frac{H_{\text{max}} + H_{\text{min}}}{2} \\
 &= \frac{\frac{25 \cdot 10^{-3} \cdot 4180 \cdot 25}{0.45\cdot10^{-3}} +
 \frac{15\cdot10^{-3}\cdot4180\cdot23}{0.55\cdot10^{-3}}}{2} \\
-&= \frac{5805555.56+2622000}{2}\\
+&= \frac{5805555.56+2622000.00}{2}\\
 &= 4213777.78 \\
 i &= H_{\text{max}} - n \\
 &= 1591777.78 \\
@@ -89,32 +99,42 @@ H &= (4213.78 \pm 1591.78) \cdot 10^3
 \end{align*}
 $$
 
-## e2
+e2:
 
 $$
 \begin{align*}
-T_{\text{init}} \  [\mathrm{{}^\circ C}] &= 20.5 \pm 0.5\\
-T_{\text{final}} \  [\mathrm{{}^\circ C}] &= 36 \pm 0.5\\
-\Delta T \  [\mathrm{{}^\circ C}] &= T_{\text{final}} - T_{\text{init}} \\
-&= 15.5 \pm 1 \\
+T_{\text{init}} &= 20.5 \pm 0.5\  [\mathrm{{}^\circ C}] \\
+T_{\text{final}}&= 36 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
+\Delta T &= T_{\text{final}} - T_{\text{init}} \\
+&= 15.5 \pm 1 \  [\mathrm{{}^\circ C}] \\
 \\
 H &= \frac{(20 \pm5) \cdot10^{-3} \cdot 4180 \cdot (15.5\pm 1)}{(0.5 \pm 0.05) \cdot 10^{-3}} \\
-&= (2742.33 \pm 1089.33) \cdot 10^3
+&= n \pm i \\
+n &= \frac{H_\text{max} + H_\text{min}}{2} \\
+&= \frac{3831666.66 + 1653000.00}{2}\\
+&= 2742333.33 \\
+i &= H_\text{max} - n \\ &= 1089333.33 \\
+H &= (2742.33 \pm 1089.33) \cdot 10^3
 \end{align*}
 $$
 
-
-## e3
+e3:
 
 $$
 \begin{align*}
-T_{\text{init}} \  [\mathrm{{}^\circ C}] &= 19 \pm 0.5\\
-T_{\text{final}} \  [\mathrm{{}^\circ C}] &= 39 \pm 0.5\\
-\Delta T \  [\mathrm{{}^\circ C}] &= T_{\text{final}} - T_{\text{init}} \\
-&= 20 \pm 1 \\
+T_{\text{init}} &= 19 \pm 0.5 \  [\mathrm{{}^\circ C}]\\
+T_{\text{final}} &= 39 \pm 0.5 \  [\mathrm{{}^\circ C}]\\
+\Delta T &= T_{\text{final}} - T_{\text{init}} \\
+&= 20 \pm 1 \  [\mathrm{{}^\circ C}] \\
 \\
 H &= \frac{(20 \pm5) \cdot10^{-3} \cdot 4180 \cdot (20\pm 1)}{(0.5 \pm 0.05) \cdot 10^{-3}} \\
-&= (3521.333 \pm 1355.33) \cdot 10^3
+&= n \pm i \\
+n &= \frac{H_\text{max} + H_\text{min}}{2} \\
+&= \frac{4878666.66 + 2168000.00}{2}\\
+&= 3521333.33 \\
+i &= H_\text{max} - n \\
+&= 1355333.33 \\
+H &= (3521.333 \pm 1355.33) \cdot 10^3 \\
 \end{align*}
 $$
 
@@ -126,31 +146,65 @@ m_{\text{demi\ cacahuète}} &= (1 \pm 0.1) \cdot 10^{-3} \ [\mathrm{kg}]
 \end{align*}
 $$
 
-## e4
+e4:
 
 $$
 \begin{align*}
-T_{\text{init}} \  [\mathrm{{}^\circ C}] &= 17 \pm 0.5\\
-T_{\text{final}} \  [\mathrm{{}^\circ C}] &= 72 \pm 0.5\\
-\Delta T \  [\mathrm{{}^\circ C}] &= T_{\text{final}} - T_{\text{init}} \\
-&= 55 \pm 1 \\
+T_{\text{init}} &= 17 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
+T_{\text{final}}&= 72 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
+\Delta T&= T_{\text{final}} - T_{\text{init}} \\
+&= 55 \pm 1  \  [\mathrm{{}^\circ C}] \\
 \\
 H &= \frac{(20 \pm5) \cdot 10^{-3} \cdot 4180 \cdot (55\pm 1)}{(1 \pm 0.1) \cdot 10^{-3}} \\
-&= (4789.19 \pm 1711.92) \cdot 10^3
+&= n \pm i \\
+n &= \frac{H_\text{max} + H_\text{min}}{2} \\
+&= \frac{6501111.11 + 3077272.73}{2}\\
+&= 4789191.92 \\
+i &= H_\text{max} - n \\
+&= 1711919.19 \\
+H &= (4789.19 \pm 1711.92) \cdot 10^3
 \end{align*}
 $$
 
-## e5
+e5:
 
 $$
 \begin{align*}
-T_{\text{init}} \  [\mathrm{{}^\circ C}] &= 20 \pm 0.5\\
-T_{\text{final}} \  [\mathrm{{}^\circ C}] &= 67 \pm 0.5\\
-\Delta T \  [\mathrm{{}^\circ C}] &= T_{\text{final}} - T_{\text{init}} \\
-&= 47 \pm 1 \\
+T_{\text{init}} &= 20 \pm 0.5 \  [\mathrm{{}^\circ C}]\\
+T_{\text{final}}&= 67 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
+\Delta T &= T_{\text{final}} - T_{\text{init}} \\
+&= 47 \pm 1 \  [\mathrm{{}^\circ C}] \\
 \\
 H &= \frac{(20 \pm5) \cdot 10^{-3} \cdot 4180 \cdot (47\pm 1)}{(1 \pm 0.1) \cdot 10^{-3}} \\
-&= (4097.67 \pm 1475.67) \cdot 10^3
+&= n \pm i \\
+n &= \frac{H_\text{max} + H_\text{min}}{2} \\
+&= \frac{5573333.33 + 262200.00}{2}\\
+&= 4097666.67 \\
+i &= H_\text{max} - n \\
+&= 1475666.67 \\
+H &= (4097.67 \pm 1475.67) \cdot 10^3
 \end{align*}
 $$
+
+Voici un tableau pour récapituler les résultats.
+
+\renewcommand{\arraystretch}{1.5}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+Expérience & \(H\ [\mathrm{J \cdot kg^{-1}}] \)\\
+\hline
+e1 & \((4213.78 \pm 1591.78) \cdot 10^3\) \\
+e2 & \((2742.33 \pm 1089.33) \cdot 10^3\)\\
+e3 & \((3521.333 \pm 1355.33) \cdot 10^3\)\\
+e4 & \((4789.19 \pm 1711.92) \cdot 10^3\)\\
+e5 & \((4097.67 \pm 1475.67) \cdot 10^3\)\\
+\(H_\text{donnée}\) & \(26400 \cdot 10^3\) \\
+\hline
+\end{tabular}
+\caption{Les pouvoir énérgétique pour tous les expériences}
+\end{table}
+
 
