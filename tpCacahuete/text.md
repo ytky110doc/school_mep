@@ -1,4 +1,3 @@
-
 # Introduction
 
 Le but de ce travail pratique est de calculer l'énergie qu'une cacahuète contient.
@@ -52,21 +51,51 @@ m_{\text{eau}} \ [\mathrm{kg}] \cdot c_{\text{eau}} \ [\mathrm{J \cdot kg^{-1} \
 \cdot \Delta T_{\text{eau}} \ [\mathrm{{}^\circ C}] \\
 H &= \frac{m_{\text{eau}} \cdot c \cdot \Delta T}{m_{\text{cacahuète}}} \ [\mathrm{J \cdot kg^{-1}}] \\
 \\
-H\text{donnée} &= 2640 \ \mathrm{kJ} / 100 \ \mathrm{g} \\
+H_\text{donnée} &= 2640 \ \mathrm{kJ} / 100 \ \mathrm{g} \\
 &= 26400 \cdot 10^3 \ [\mathrm{J \cdot kg^{-1}}]
 \end{align*}
 $$
 
+## L'Expérience
+
+Voici le matériel nécessaire:
+
+- une éprouvette
+- une pince en bois
+- une pince plate
+- de l'eau
+- de la cacahuète
+- un thermomètre
+- un bécher (pour mettre la même quantité d'eau)
+- une balance (pour mesurer la masse des cacahuètes)
+
+Et le schéma de l'installation:
+
 \newpage
 
-# Résultats
+(schéma ici)
+
+\newpage
+
+# Recherche et Résultats
+
+Voici les étapes de l'expérience:
+
+1. Préparer les cacahuètes
+2. Mettre de l'eau dans l'éprouvette
+3. Pincer l'éprouvette avec la pince en bois
+4. Pincer la cacahuète avec la pince plate
+5. Maintenir l'éprouvette juste au dessus de la cacahuète
+6. Brûler la cacahuète.
+7. Répéter les étapes 2 à 6 (éventuellement en variant les paramètres).
 
 Nous avons pris toujours la même quantité d'eau
 en utilisant le même bécher gradué à 20ml.  
-Pour la chaleur massique de l'eau $c$, j'ai utilisé $4180\ [\mathrm{J \cdot kg^{-1}\cdot{}^\circ C^{-1}}]$.  
+La chaleur massique de l'eau $c$ est donnée: $4180\ [\mathrm{J \cdot kg^{-1}\cdot{}^\circ C^{-1}}]$.  
 Pour estimer la masse d'un quart de cacahuète,
 nous avons pesé 5 cacahuètes et divisé par 20.
-La balance affichait au gramme donc j'ai mis une incertitude de $1\ [\mathrm{g}]$ pour la valeur mesurée.
+La balance affichait au gramme et la valeur bougeait
+donc j'ai mis une incertitude de $1\ [\mathrm{g}]$ pour la valeur mesurée.
 
 $$
 \begin{align*}
@@ -233,4 +262,16 @@ M & \((3872.86 \pm 1444.80) \cdot 10^3\)\\
 \caption{Les pouvoir énérgétique pour tous les expériences}
 \end{table}
 
+# Analyse
 
+Les valeurs sont cohérents entre eux.
+Je trouve que l'expérience est plutôt réussite.
+
+Maintenant je suis étonné quand je compare avec la valeur donnée.
+La moyenne des valeurs calculées correspond à $(14.67 \pm 5.47) \%$ de la valeur donnée.
+Donc si je n'ai pas fait d'erreur dans les calculs,
+il y a eu $(85.33 \pm 5.47) \%$ de perte:
+l'énergie partie dans l'air et l'éprouvette,
+la cacahuète pas brûlée en entier, etc.
+
+# Conclusion
