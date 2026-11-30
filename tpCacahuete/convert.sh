@@ -14,7 +14,13 @@ cd build
 cat "$f" | grep -v '$$' > input.md
 pandoc input.md -o output.tex
 echo '\input{ypreface.tex}
-\begin{document}' > input.tex
+
+\title{L'\''énergie d'\''une cacahuète}
+\author{Yutaka Goy}
+\date{2026-01-04}
+
+\begin{document}
+\maketitle' > input.tex
 cat output.tex >> input.tex
 echo '\end{document}' >> input.tex
 cp ../ypreface.tex .
