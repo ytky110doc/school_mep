@@ -255,6 +255,8 @@ M & \(1864.28 \pm 528.77\)\\
 Les valeurs sont cohérents entre eux.
 Je trouve que l'expérience est plutôt réussite.
 
+On voit qu'il y a beaucoup de différence entre les valeurs calculées et la valeur donnée.
+La moyenne des énergies correspond à $(14.67 \pm 5.47) \%$ de la valeur donnée.
 ...
 
 # Conclusion
