@@ -4,11 +4,11 @@ Le but de ce travail pratique est de calculer l'énergie qu'une cacahuète conti
 On chauffe de l'eau en brûlant une cacahuète,
 calcule l'énergie thermique depuis la variation de la température de l'eau,
 et on peut trouver l'énergie qu'une cacahuète donne.
-Et on compara avec l'énergie marquée sur l'embalage qui est $2640 \ \mathrm{kJ} / 100 \ \mathrm{g}$.
+Et on compara avec l'énergie marquée sur l'emballage qui est $2640 \ \mathrm{kJ} / 100 \ \mathrm{g}$.
 
 ## Théories
 
-Voici les deux formules les plus importantes pour cette recherche.
+Voici la formule importante pour cette recherche.
 
 $$
 \begin{align*}
@@ -92,7 +92,7 @@ T_{\text{final}}&= 46.5 \pm 0.5 \  [\mathrm{{}^\circ C}] \\
 \Delta T&= T_{\text{final}} - T_{\text{init}} \\
 &= 24 \pm 1 \  [\mathrm{{}^\circ C}] \\
 \\
-E_\text{comb} &= (20 \pm 5) \cdot 10^{-3} \cdot 4180 \cdot (24\pm 1) \\
+E_\text{therm} &= (20 \pm 5) \cdot 10^{-3} \cdot 4180 \cdot (24\pm 1) \\
 &= n \pm i \\
 n &= \frac{E_{\text{max}} + E_{\text{min}}}{2} \\
 &= \frac{25 \cdot 10^{-3} \cdot 4180 \cdot 25 +
@@ -224,7 +224,7 @@ L'énergie qui est donnée est $2640 \ \mathrm{kJ} / 100 \ \mathrm{g}$, qu'on va
 $$
 \begin{align*}
 100\ \mathrm{g} &\rightarrow 2640000\ \mathrm{J} \\
-0.5 \pm 0.05 \ \mathrm{g} \ [\mathrm{kg}] &\rightarrow \frac{2640000 \cdot 0.05}{100} = 13200 \pm 1320 \ \mathrm{J}
+0.5 \pm 0.05 \ \mathrm{g} &\rightarrow \frac{2640000 \cdot (0.5\pm0.05)}{100} = 13200 \pm 1320 \ \mathrm{J}
 \end{align*}
 $$
 
@@ -236,7 +236,7 @@ Voici un tableau pour récapituler les résultats.
 \centering
 \begin{tabular}{|l|l|}
 \hline
-Expérience & \(E_\text{combustion} \ \text{pour un quart de cacahuète}\ [\mathrm{J}] \)\\
+Expérience & \(E_\text{thermique} \ \text{pour un quart de cacahuète}\ [\mathrm{J}] \)\\
 \hline
 E1 & \(2027.30 \pm 585.20\) \\
 E2 & \(1316.70 \pm 407.55\)\\
@@ -264,4 +264,7 @@ Je suis étonné qu'il y a autant de différence entre la valeur réelle.
 
 # Conclusion
 
-
+Il y a beaucoup de perte lors de la combustion d'une cacahuète.
+L'énergie fournise à l'eau en brûlant un quart de cacahuète,
+en moyenne $1864.28 \pm 528.77\ [\mathrm{J}]$,
+est seulement $(14.67 \pm 5.47) \%$ de l'énergie que le quart de cacahuète contient.

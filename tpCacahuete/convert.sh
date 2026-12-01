@@ -17,7 +17,7 @@ echo '\input{ypreface.tex}
 
 \title{L'\''énergie d'\''une cacahuète}
 \author{Yutaka Goy}
-\date{2026-01-04}
+\date{02.12.2026}
 
 \begin{document}
 \maketitle' > input.tex
