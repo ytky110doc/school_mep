@@ -4,7 +4,7 @@ Le but de ce travail pratique est de calculer l'énergie qu'une cacahuète conti
 On chauffe de l'eau en brûlant une cacahuète,
 calcule l'énergie thermique depuis la variation de la température de l'eau,
 et on peut trouver l'énergie qu'une cacahuète donne.
-Et on compara avec l'énergie marquée sur l'emballage qui est $2640 \ \mathrm{kJ} / 100 \ \mathrm{g}$.
+Et on comparera avec l'énergie marquée sur l'emballage qui est $2640 \ \mathrm{kJ} / 100 \ \mathrm{g}$.
 
 ## Théories
 
@@ -256,12 +256,12 @@ M & \(1864.28 \pm 528.77\)\\
 \(E_\text{donnée}\) & \(13200 \pm 1320\) \\
 \hline
 \end{tabular}
-\caption{L'énergie thermique pour tous les expériences}
+\caption{L'énergie thermique pour toutes les expériences}
 \end{table}
 
 # Analyse
 
-Les valeurs sont cohérents entre eux.
+Les valeurs sont cohérentes entre eux.
 Je trouve que l'expérience est plutôt réussite.
 
 On voit qu'il y a beaucoup de différence entre les valeurs calculées et la valeur donnée.
@@ -269,7 +269,7 @@ La moyenne des énergies correspond à $(14.67 \pm 5.47) \%$ de la valeur donné
 On peut dire qu'il y a beaucoup de perte qui représente $(85.33 \pm 5.47) \%$ de la valeur donnée.
 Les pertes sont dues à l'énergie thermique qui part dans l'air et dans l'éprouvette,
 à la cacahuète qui ne brûle pas à l'entier, et aux incertitudes dans les mesures.
-Je suis étonné qu'il y a autant de différence entre la valeur réelle. 
+Je suis étonné qu'il y ait autant de différence entre la valeur réelle. 
 
 # Conclusion
 
