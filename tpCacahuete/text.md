@@ -66,7 +66,7 @@ Voici les étapes de l'expérience:
 Nous avons pris toujours la même quantité d'eau
 en utilisant le même bécher gradué à 20ml.
 
-La chaleur massique de l'eau $c$ est donnée: $4180\ [\mathrm{J \cdot kg^{-1}\cdot{}^\circ C^{-1}}]$.  
+La chaleur massique de l'eau $c$ est donnée: $4180\ [\mathrm{J \cdot kg^{-1}\cdot{}^\circ C^{-1}}]$.
 
 Nous avons brulé un quart de cacahuète pour les 3 premiers mesures.
 Pour estimer la masse d'un quart de cacahuète,
@@ -83,7 +83,7 @@ m_{\text{quart\ cacahuète}} &= (0.5 \pm 0.05) \cdot 10^{-3} \ [\mathrm{kg}] \\
 \end{align*}
 $$
 
-e1:
+Expérience 1:
 
 $$
 \begin{align*}
@@ -105,7 +105,7 @@ E &= 2027.3 \pm 585.2
 \end{align*}
 $$
 
-e2:
+E2:
 
 $$
 \begin{align*}
@@ -125,7 +125,7 @@ E &= 1316.70 \pm 407.55
 \end{align*}
 $$
 
-e3:
+E3:
 
 $$
 \begin{align*}
@@ -147,7 +147,7 @@ $$
 
 Ensuite nous avons changé la masse de cacahuète: nous avons utilisé une demi-cacahuète.
 
-e4:
+E4:
 
 $$
 \begin{align*}
@@ -167,7 +167,7 @@ E &= 4618.90 \pm 1233.10
 \end{align*}
 $$
 
-e5:
+E5:
 
 $$
 \begin{align*}
@@ -236,13 +236,13 @@ Voici un tableau pour récapituler les résultats.
 \centering
 \begin{tabular}{|l|l|}
 \hline
-Expérience & \(E\ [\mathrm{J}] \)\\
+Expérience & \(E_\text{combustion} \ \text{pour un quart de cacahuète}\ [\mathrm{J}] \)\\
 \hline
-e1 & \(2027.30 \pm 585.20\) \\
-e2 & \(1316.70 \pm 407.55\)\\
-e3 & \(1692.90 \pm 501.60\)\\
-e4 & \(2309.45 \pm 616.55\)\\
-e5 & \(1975.05 \pm 532.95\)\\
+E1 & \(2027.30 \pm 585.20\) \\
+E2 & \(1316.70 \pm 407.55\)\\
+E3 & \(1692.90 \pm 501.60\)\\
+E4 & \(2309.45 \pm 616.55\)\\
+E5 & \(1975.05 \pm 532.95\)\\
 M & \(1864.28 \pm 528.77\)\\
 \(E_\text{donnée}\) & \(13200 \pm 1320\) \\
 \hline
@@ -257,6 +257,11 @@ Je trouve que l'expérience est plutôt réussite.
 
 On voit qu'il y a beaucoup de différence entre les valeurs calculées et la valeur donnée.
 La moyenne des énergies correspond à $(14.67 \pm 5.47) \%$ de la valeur donnée.
-...
+On peut dire qu'il y a beaucoup de perte qui représente $(85.33 \pm 5.47) \%$ de la valeur donnée.
+Les pertes sont dues à l'énergie thermique qui part dans l'air,
+à la cacahuète qui ne brûle pas à l'entier, et aux incertitudes dans les mesures.
+Je suis étonné qu'il y a autant de différence entre la valeur réelle. 
 
 # Conclusion
+
+
