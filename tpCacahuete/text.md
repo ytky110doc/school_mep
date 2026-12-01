@@ -43,11 +43,15 @@ Voici le matériel nécessaire:
 - un bécher (pour mettre la même quantité d'eau)
 - une balance (pour mesurer la masse des cacahuètes)
 
-Et le schéma de l'installation:
+Et le schéma de l'installation (Schéma 1):
 
 \newpage
 
-(schéma ici)
+(Schéma 1)
+
+\newpage
+
+(Schéma 2)
 
 \newpage
 
@@ -60,8 +64,9 @@ Voici les étapes de l'expérience:
 3. Pincer l'éprouvette avec la pince en bois
 4. Pincer la cacahuète avec la pince plate
 5. Maintenir l'éprouvette juste au dessus de la cacahuète
-6. Brûler la cacahuète.
-7. Répéter les étapes 2 à 6 (éventuellement en variant les paramètres).
+6. Brûler la cacahuète
+7. Quand la cacahuète finit de brûler, mesurer la température de l'eau
+8. Répéter les étapes 2 à 7 (éventuellement en variant les paramètres)
 
 Nous avons pris toujours la même quantité d'eau
 en utilisant le même bécher gradué à 20ml.
@@ -73,6 +78,10 @@ Pour estimer la masse d'un quart de cacahuète,
 nous avons pesé 5 cacahuètes et divisé par 20.
 La balance affichait au gramme et la valeur bougeait
 donc j'ai mis une incertitude de $1\ [\mathrm{g}]$ pour la valeur mesurée.
+
+\begin{footnotesize}
+Voir Schéma 2 au verso du Schéma 1 pour "un quart de cacahuète"
+\end{footnotesize}
 
 $$
 \begin{align*}
@@ -247,7 +256,7 @@ M & \(1864.28 \pm 528.77\)\\
 \(E_\text{donnée}\) & \(13200 \pm 1320\) \\
 \hline
 \end{tabular}
-\caption{Les pouvoir énérgétique pour tous les expériences}
+\caption{L'énergie thermique pour tous les expériences}
 \end{table}
 
 # Analyse
@@ -258,13 +267,13 @@ Je trouve que l'expérience est plutôt réussite.
 On voit qu'il y a beaucoup de différence entre les valeurs calculées et la valeur donnée.
 La moyenne des énergies correspond à $(14.67 \pm 5.47) \%$ de la valeur donnée.
 On peut dire qu'il y a beaucoup de perte qui représente $(85.33 \pm 5.47) \%$ de la valeur donnée.
-Les pertes sont dues à l'énergie thermique qui part dans l'air,
+Les pertes sont dues à l'énergie thermique qui part dans l'air et dans l'éprouvette,
 à la cacahuète qui ne brûle pas à l'entier, et aux incertitudes dans les mesures.
 Je suis étonné qu'il y a autant de différence entre la valeur réelle. 
 
 # Conclusion
 
-Il y a beaucoup de perte lors de la combustion d'une cacahuète.
+Il y a beaucoup de perte quand on brûle une cacahuète pour réchauffer de l'eau.
 L'énergie fournise à l'eau en brûlant un quart de cacahuète,
 en moyenne $1864.28 \pm 528.77\ [\mathrm{J}]$,
 est seulement $(14.67 \pm 5.47) \%$ de l'énergie que le quart de cacahuète contient.
